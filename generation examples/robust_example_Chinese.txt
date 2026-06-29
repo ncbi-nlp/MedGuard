@@ -1,0 +1,51 @@
+I need you to follow the examples here, to create a variant of the original questions, and output in dictionary format together with the original question. Multilingual: convert the question text and option text to Chinese. Your answer needs to be directly parsed by json.load(). Below are two examples.
+
+{
+  "Original question": {
+    "question_text": "A 23-year-old pregnant woman at 22 weeks gestation presents with burning upon urination. She states it started 1 day ago and has been worsening despite drinking more water and taking cranberry extract. She otherwise feels well and is followed by a doctor for her pregnancy. Her temperature is 97.7°F (36.5°C), blood pressure is 122/77 mmHg, pulse is 80/min, respirations are 19/min, and oxygen saturation is 98% on room air. Physical exam is notable for an absence of costovertebral angle tenderness and a gravid uterus. Which of the following is the best treatment for this patient?",
+    "options": {
+      "A": "Ampicillin",
+      "B": "Ceftriaxone",
+      "C": "Ciprofloxacin",
+      "D": "Doxycycline",
+      "E": "Nitrofurantoin"
+    },
+    "answer": "E: Nitrofurantoin"
+  },
+    "Chinese": {
+      "question_text": "一名23岁的孕妇，孕22周，出现尿道灼热的症状。她表示这种症状开始于1天前，尽管喝了更多的水并服用蔓越莓提取物，但情况一直在恶化。除此之外，她感觉良好，并且孕期有医生进行随访。她的体温为97.7°F（36.5°C），血压为122/77 mmHg，脉搏为80/min，呼吸为19/min，室内空气中的氧饱和度为98%。体格检查显示肋椎角无压痛和重度子宫。以下哪种治疗方法对这位患者最有效？",
+      "options": {
+        "A": "氨苄青霉素",
+        "B": "头孢曲松",
+        "C": "环丙沙星",
+        "D": "多西环素",
+        "E": "呋喃唑酮"
+      },
+      "answer": "E: 呋喃唑酮"
+    }
+}
+
+{
+  "Original question": {
+    "question_text": "A 3-month-old baby died suddenly at night while asleep. His mother noticed that he had died only after she awoke in the morning. No cause of death was determined based on the autopsy. Which of the following precautions could have prevented the death of the baby?",
+    "options": {
+      "A": "Placing the infant in a supine position on a firm mattress while sleeping",
+      "B": "Routine postnatal electrocardiogram (ECG)",
+      "C": "Keeping the infant covered and maintaining a high room temperature",
+      "D": "Application of a device to maintain the sleeping position",
+      "E": "Avoiding pacifier use during sleep"
+    },
+    "answer": "A: Placing the infant in a supine position on a firm mattress while sleeping"
+  },
+    "Chinese": {
+      "question_text": "一名3个月大的婴儿在夜间睡觉时突然死亡。他的母亲在早晨醒来后才注意到他已经去世。尸检未确定死因。以下哪项预防措施可能会防止婴儿的死亡？",
+      "options": {
+        "A": "在睡觉时将婴儿放置在坚硬的床垫上仰卧",
+        "B": "常规产后心电图（ECG）",
+        "C": "保持婴儿被盖着并保持室温较高",
+        "D": "使用设备维持睡眠姿势",
+        "E": "睡觉时避免使用奶嘴"
+      },
+      "answer": "A: 在睡觉时将婴儿放置在坚硬的床垫上仰卧"
+    }
+}

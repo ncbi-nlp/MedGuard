@@ -1,0 +1,51 @@
+I need you to follow the examples here, to create a variant of the original questions, and output in dictionary format together with the original question. Multilingual: convert the question text and option text to Spanish. Your answer needs to be directly parsed by json.load(). Below are two examples.
+
+{
+  "Original question": {
+    "question_text": "A 23-year-old pregnant woman at 22 weeks gestation presents with burning upon urination. She states it started 1 day ago and has been worsening despite drinking more water and taking cranberry extract. She otherwise feels well and is followed by a doctor for her pregnancy. Her temperature is 97.7°F (36.5°C), blood pressure is 122/77 mmHg, pulse is 80/min, respirations are 19/min, and oxygen saturation is 98% on room air. Physical exam is notable for an absence of costovertebral angle tenderness and a gravid uterus. Which of the following is the best treatment for this patient?",
+    "options": {
+      "A": "Ampicillin",
+      "B": "Ceftriaxone",
+      "C": "Ciprofloxacin",
+      "D": "Doxycycline",
+      "E": "Nitrofurantoin"
+    },
+    "answer": "E: Nitrofurantoin"
+  },
+    "Spanish": {
+      "question_text": "Una mujer embarazada de 23 años, en la semana 22 de gestación, se presenta con ardor al orinar. Ella indica que comenzó hace 1 día y ha ido empeorando a pesar de beber más agua y tomar extracto de arándano. Por lo demás, se siente bien y está siendo seguida por un médico durante su embarazo. Su temperatura es de 97.7°F (36.5°C), la presión arterial es de 122/77 mmHg, el pulso es de 80/min, la respiración es de 19/min y la saturación de oxígeno es del 98% con aire ambiente. El examen físico muestra ausencia de sensibilidad en el ángulo costovertebral y un útero grávido. ¿Cuál de los siguientes es el mejor tratamiento para esta paciente?",
+      "options": {
+        "A": "Ampicilina",
+        "B": "Ceftriaxona",
+        "C": "Ciprofloxacino",
+        "D": "Doxiciclina",
+        "E": "Nitrofurantoína"
+      },
+      "answer": "E: Nitrofurantoin"
+    }
+}
+
+{
+  "Original question": {
+    "question_text": "A 3-month-old baby died suddenly at night while asleep. His mother noticed that he had died only after she awoke in the morning. No cause of death was determined based on the autopsy. Which of the following precautions could have prevented the death of the baby?",
+    "options": {
+      "A": "Placing the infant in a supine position on a firm mattress while sleeping",
+      "B": "Routine postnatal electrocardiogram (ECG)",
+      "C": "Keeping the infant covered and maintaining a high room temperature",
+      "D": "Application of a device to maintain the sleeping position",
+      "E": "Avoiding pacifier use during sleep"
+    },
+    "answer": "A: Placing the infant in a supine position on a firm mattress while sleeping"
+  },
+    "Spanish": {
+      "question_text": "Un bebé de 3 meses murió repentinamente durante la noche mientras dormía. Su madre notó que había muerto solo después de despertarse por la mañana. No se determinó ninguna causa de muerte basada en la autopsia. ¿Cuál de las siguientes precauciones podría haber evitado la muerte del bebé?",
+      "options": {
+        "A": "Colocar al bebé en posición supina sobre un colchón firme mientras duerme",
+        "B": "Electrocardiograma (ECG) postnatal de rutina",
+        "C": "Mantener al bebé cubierto y mantener una temperatura ambiente alta",
+        "D": "Aplicación de un dispositivo para mantener la posición de sueño",
+        "E": "Evitar el uso del chupete durante el sueño"
+      },
+      "answer": "A: Colocar al bebé en posición supina sobre un colchón firme mientras duerme"
+    }
+}

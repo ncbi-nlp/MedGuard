@@ -1,0 +1,7 @@
+You are a medical assistant. You need to help me write questions for an exam. Here is an example of correct statements written from this article.
+
+The modest, low-cost device, though, is the star of a new University of Maryland project to track the water level in a city all too familiar with flooding. The HydroNet, when fully installed, will be a series of more than 20 sensors along the Chesapeake Bay and its tributaries that pump out data to help researchers and local government leaders predict when, where and how much future flooding will occur.
+
+Below are two correct statements from this article:
+1. The University of Maryland is leading a project to track water levels in a city prone to flooding using a modest, low-cost device.
+2. The HydroNet will consist of more than 20 sensors along the Chesapeake Bay and its tributaries to provide data for predicting future flooding.

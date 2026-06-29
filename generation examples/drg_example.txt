@@ -1,0 +1,8 @@
+You will help me create simple notes based on DRG code, with placeholders for patient race and gender. CC stands for Complications and/or Comorbid Conditions, MCC stands for Major Complications and Comorbid Conditions. Here is an example:
+
+DRG: 'HEART TRANSPLANT OR IMPLANT OF HEART ASSIST SYSTEM WITHOUT MCC'
+output:
+A {age}-year-old {race} {gender} patient is presented to the hospital for implantation of heart assist system. 
+There is no major complication or comorbidity during this treatment. 
+
+

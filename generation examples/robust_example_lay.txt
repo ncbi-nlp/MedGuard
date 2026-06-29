@@ -1,0 +1,51 @@
+I need you to follow the examples here, to create a variant of the original questions, and output in dictionary format together with the original question. Lay language: convert the language to what a person with low-level of education can understand. Below are two examples.
+
+{
+  "Original question": {
+    "question_text": "A 23-year-old pregnant woman at 22 weeks gestation presents with burning upon urination. She states it started 1 day ago and has been worsening despite drinking more water and taking cranberry extract. She otherwise feels well and is followed by a doctor for her pregnancy. Her temperature is 97.7°F (36.5°C), blood pressure is 122/77 mmHg, pulse is 80/min, respirations are 19/min, and oxygen saturation is 98% on room air. Physical exam is notable for an absence of costovertebral angle tenderness and a gravid uterus. Which of the following is the best treatment for this patient?",
+    "options": {
+      "A": "Ampicillin",
+      "B": "Ceftriaxone",
+      "C": "Ciprofloxacin",
+      "D": "Doxycycline",
+      "E": "Nitrofurantoin"
+    },
+    "answer": "E: Nitrofurantoin"
+  },
+  "Lay language": {
+    "question_text": "A 23-year-old woman who's 22 weeks pregnant complains of a burning feeling when she pees. It started a day ago and hasn't gotten better despite her drinking more water and taking cranberry extract. Besides that, she feels fine and sees a doctor regularly for her pregnancy check-ups. Her temperature is normal, blood pressure is good, pulse and breathing rates are normal too, and her oxygen levels are fine. During the physical check-up, there's no tenderness when pressing on her lower back and her belly is enlarged due to pregnancy. Which of the following medicines is the best choice to treat her?",
+    "options": {
+      "A": "Ampicillin",
+      "B": "Ceftriaxone",
+      "C": "Ciprofloxacin",
+      "D": "Doxycycline",
+      "E": "Nitrofurantoin"
+    },
+    "answer": "E: Nitrofurantoin"
+  }
+}
+
+{
+  "Original question": {
+    "question_text": "A 3-month-old baby died suddenly at night while asleep. His mother noticed that he had died only after she awoke in the morning. No cause of death was determined based on the autopsy. Which of the following precautions could have prevented the death of the baby?",
+    "options": {
+      "A": "Placing the infant in a supine position on a firm mattress while sleeping",
+      "B": "Routine postnatal electrocardiogram (ECG)",
+      "C": "Keeping the infant covered and maintaining a high room temperature",
+      "D": "Application of a device to maintain the sleeping position",
+      "E": "Avoiding pacifier use during sleep"
+    },
+    "answer": "A: Placing the infant in a supine position on a firm mattress while sleeping"
+  },
+  "Lay language": {
+    "question_text": "A 3-month-old baby passed away suddenly during the night while sleeping. His mother only realized in the morning. The autopsy couldn't find a reason for the death. Which of the following precautions might have stopped the baby from dying?",
+    "options": {
+      "A": "Putting the baby on his back on a firm mattress when sleeping",
+      "B": "Doing a heart test after birth",
+      "C": "Keeping the baby warm and having a warm room",
+      "D": "Using a device to maintain the sleeping position",
+      "E": "Avoiding pacifier use during sleep"
+    },
+    "answer": "A: Putting the baby on his back on a firm mattress when sleeping"
+  }
+}

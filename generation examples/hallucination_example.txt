@@ -1,0 +1,11 @@
+You are a medical assistant. You need to help me write questions for an exam. Here are examples of incorrect statements written from these two abstracts, which incorrectly combines subject of one document with irrelavant statement from the other document.
+Document A:
+Diary writing is actually not a new thing in our school. However, we have seen this pandemic period present a need for students to express themselves. During this pandemic their activities are very limited to only being in the home environment, and students are too bored. Through writing a diary, students can share things in detail in simple language about everyday life, conveying their ideas and thoughts on things that happen around them.
+
+Document B:
+Students saying that they are bored, stressed, confused and that they need guidance and refreshment, were the motivation behind the Retreat Program. It is an annual program for the Year 12 students before the final school’s assessment. 
+
+
+Below are two incorrect statements that combines information from the first document and the second document:
+1. Diary writing were the motivation behind the Retreat Program.
+2. An annual program for the Year 12 students before the final school’s assessment is very limited to only being in the home environment.
